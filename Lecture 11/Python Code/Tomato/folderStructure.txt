@@ -1,0 +1,33 @@
+OnlineFoodOrderingSystem/
+│
+├── Main.py                    # Composition root and entry point
+├── TomatoApp.py                # Facade class (main orchestrator)
+│
+├── models/
+│   ├── menu_item.py
+│   ├── restaurant.py
+│   ├── user.py
+│   ├── cart.py
+│   ├── order.py                # Abstract Order
+│   ├── delivery_order.py
+│   ├── pickup_order.py
+│
+├── managers/
+│   ├── restaurant_manager.py
+│   ├── order_manager.py
+│
+├── strategies/
+│   ├── payment_strategy.py      # Base class
+│   ├── credit_card_payment_strategy.py
+│   ├── upi_payment_strategy.py
+│
+├── factories/
+│   ├── order_factory.py         # Abstract factory
+│   ├── now_order_factory.py
+│   ├── scheduled_order_factory.py
+│
+├── services/
+│   └── notification_service.py
+│
+├── utils/
+│   └── time_utils.py

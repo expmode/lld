@@ -1,0 +1,40 @@
+MusicPlayerApplication/
+│   Main.py                      # Composition root and entry point
+│   MusicPlayerApplication.py    # High-level application/demo runner
+│   MusicPlayerFacade.py         # Facade class (orchestrator)
+│
+├── core/
+│   └── audio_engine.py           # Playback engine
+│
+├── strategies/
+│   ├── play_strategy.py
+│   ├── sequential_play_strategy.py
+│   ├── random_play_strategy.py
+│   └── custom_queue_strategy.py
+│
+├── enums/                         # All shared enum types
+│   ├── device_type.py            # enum class DeviceType { BLUETOOTH, WIRED, HEADPHONES }
+│   └── play_strategy_type.py      # enum class PlayStrategyType { SEQUENTIAL, RANDOM, CUSTOM_QUEUE }
+│
+├── models/
+│   ├── song.py
+│   └── playlist.py
+│
+├── device/                        # Audio device interfaces & adapters
+│   ├── i_audio_output_device.py
+│   ├── wired_speaker_adapter.py
+│   ├── headphones_adapter.py
+│   └── bluetooth_speaker_adapter.py
+│
+├── external/                      # External devices
+│   ├── wired_speaker_api.py
+│   ├── headphones_api.py
+│   └── bluetooth_speaker_api.py
+│
+├── factories/
+│   └── device_factory.py        # Creates IAudioOutputDevice instances
+│
+└── managers/
+    ├── playlist_manager.py
+    ├── strategy_manager.py
+    └── device_manager.py
